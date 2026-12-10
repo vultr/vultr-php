@@ -39,7 +39,7 @@ class ISOService extends VultrService
 	}
 
 	/**
-	 * Get all publically available isos regardless of account.
+	 * Get all publicly available isos regardless of account.
 	 *
 	 * @param $options - ListOptions|null - Interact via reference.
 	 * @throws ISOException
