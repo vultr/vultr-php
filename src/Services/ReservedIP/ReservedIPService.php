@@ -48,7 +48,7 @@ class ReservedIPService extends VultrService
 	}
 
 	/**
-	 * @param $region - string - Region identifaction site code.
+	 * @param $region - string - Region identification site code.
 	 * @param $ip_type - string - v4 or v6
 	 * @param $label - string - What shall you name it?
 	 * @throws ReservedIPException

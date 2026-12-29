@@ -16,7 +16,7 @@
 
 Must have a PSR7, PSR17, and PSR18 Compatible HTTP Client. 
 [View all PSR's](https://www.php-fig.org/psr/)
-This client will act on those interfaces which allow for dependancy injection. See Usage for more info.
+This client will act on those interfaces which allow for dependency injection. See Usage for more info.
 https://packagist.org/providers/psr/http-client-implementation
 
 ### Installation
@@ -93,7 +93,7 @@ while (true)
 ```
 
 #### ModelOptions Usage
-ModelOptions are objects that allow the user to pass in many arguments that don't neccessarily belong to a Model object. These are attributes that are specific to creation and update functions throughout the client library. Usage of these objects are quite simple. The idea was to reduce code complexity but also give the flexibility to deprecate certain methods when/if attributes are removed from responses.
+ModelOptions are objects that allow the user to pass in many arguments that don't necessarily belong to a Model object. These are attributes that are specific to creation and update functions throughout the client library. Usage of these objects are quite simple. The idea was to reduce code complexity but also give the flexibility to deprecate certain methods when/if attributes are removed from responses.
 
 Lets take InstanceCreate for example. This object has many properties in it, that are all underscore_cased. These property names are than used to generate a request to the api.
 

@@ -57,7 +57,7 @@ class ObjectStorageService extends VultrService
 	}
 
 	/**
-	 * Create a object storage subscription in a region based on the cluster_id.
+	 * Create an object storage subscription in a region based on the cluster_id.
 	 *
 	 * @see https://www.vultr.com/api/#operation/create-object-storage
 	 * @param $cluster_id - integer - @see https://www.vultr.com/api/#operation/list-object-storage-clusters
