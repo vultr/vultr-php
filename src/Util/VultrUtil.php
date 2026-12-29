@@ -28,7 +28,7 @@ class VultrUtil
 	 * Model is passed in via reference, the model will immediately be reset before its mapped and cloned.
 	 * @param $prop - The arching prop that has the contents that we will map the object to.
 	 * Ex a Backup object will have "backup" : { 'id', etc etc}
-	 * So in $prop we would specifiy "backup"
+	 * So in $prop we would specify "backup"
 	 * @throws VultrException
 	 * @return ModelInterface
 	 */
@@ -42,7 +42,7 @@ class VultrUtil
 
 		if (!is_object($object))
 		{
-			throw new VultrException('Failed to map object for '.get_class($model).': Object is invalid. Percieved Object Data: '.var_export($object, true).'. Object Parameter: '.var_export($stdclass, true));
+			throw new VultrException('Failed to map object for '.get_class($model).': Object is invalid. Perceived Object Data: '.var_export($object, true).'. Object Parameter: '.var_export($stdclass, true));
 		}
 
 		$model->resetObject();
@@ -65,7 +65,7 @@ class VultrUtil
 	 * Model is passed in via reference, the model will immediately be reset before its mapped and cloned.
 	 * @param $prop - The arching prop that has the contents that we will map the object to.
 	 * Ex a Backup object will have "backup" : { 'id', etc etc}
-	 * So in $prop we would specifiy "backup"
+	 * So in $prop we would specify "backup"
 	 * @throws VultrException
 	 * @return ModelInterface
 	 */

@@ -66,7 +66,7 @@ class VultrClientHandler
 
 	/**
 	 * @param $uri - string - anything after api.vultr.com/v2/
-	 * @param $params - array|null - query parameters that will be added to the uri query stirng.
+	 * @param $params - array|null - query parameters that will be added to the uri query string.
 	 * @throws VultrClientException
 	 * @return ResponseInterface
 	 */
@@ -116,7 +116,7 @@ class VultrClientHandler
 
 	/**
 	 * @param $uri - string - anything after api.vultr.com/v2/
-	 * @param $params - array|null - query parameters that will be added to the uri query stirng.
+	 * @param $params - array|null - query parameters that will be added to the uri query string.
 	 * @throws VultrClientException
 	 * @return ResponseInterface
 	 */

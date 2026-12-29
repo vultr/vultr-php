@@ -1,9 +1,9 @@
-# Contriubting to vultr-php
+# Contributing to vultr-php
 
 ## Overview
 
 - All code should run through `composer lint`
-- All code must **must be tested** `composer test`
+- All code **must be tested** `composer test`
 
 ## Linting
 
@@ -36,7 +36,7 @@ composer test -- --filter AccountTest
 
 ## Versioning
 
-Vultr Php follows [SemVer](http://semver.org/) for versioning. New functionality will result in a increment to the MINOR version and bug fixes will result in a increment to the PATCH version. Breaking changes or incompatible Client changes will result in MAJOR version.
+Vultr Php follows [SemVer](http://semver.org/) for versioning. New functionality will result in an increment to the MINOR version and bug fixes will result in an increment to the PATCH version. Breaking changes or incompatible Client changes will result in MAJOR version.
 
 ## Releases
 

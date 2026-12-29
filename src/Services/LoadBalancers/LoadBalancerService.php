@@ -85,7 +85,7 @@ class LoadBalancerService extends VultrService
 		}
 		catch (VultrClientException $e)
 		{
-			throw new LoadBalancerException('Failed to update baremetal server: '.$e->getMessage(), $e->getHTTPCode(), $e);
+			throw new LoadBalancerException('Failed to update load balancer: '.$e->getMessage(), $e->getHTTPCode(), $e);
 		}
 	}
 
@@ -117,13 +117,13 @@ class LoadBalancerService extends VultrService
 	}
 
 	/**
-	 * Get a specific forwarding rule for on a load balancer.
+	 * Get a specific forwarding rule on a load balancer.
 	 *
 	 * @see https://www.vultr.com/api/#operation/get-load-balancer-forwarding-rule
 	 * @param $loadbalancer_id - string - Example: cb676a46-66fd-4dfb-b839-443f2e6c0b60
 	 * @param $forward_id - string - Example: cb676a46-66fd-4dfb-b839-443f2e6c0b60
 	 * @throws LoadBalancerException
-	 * @return FowardRule
+	 * @return ForwardRule
 	 */
 	public function getForwardingRule(string $loadbalancer_id, string $forward_id) : ForwardRule
 	{

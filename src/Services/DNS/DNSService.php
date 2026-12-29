@@ -81,7 +81,7 @@ class DNSService extends VultrService
 	}
 
 	/**
-	 * Update the domain to enabled/disable other options.
+	 * Update the domain to enable/disable other options.
 	 *
 	 * @see https://www.vultr.com/api/#tag/dns/operation/update-dns-domain
 	 * @throws DNSException
